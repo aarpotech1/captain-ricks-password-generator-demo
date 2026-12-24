@@ -1,6 +1,6 @@
 # Captain Rick's Autonomous Password Generator — DEMO
 
-**Free password generator for all — guaranteed.**
+**Password generator for all — guaranteed.**
 
 This is the free try-out copy. Open `index.html` in any browser and it makes
 real passwords and names right there in your own browser, with the same
